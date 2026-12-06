@@ -65,7 +65,7 @@ window.KOLO = {
   }
 };
 
-// 243: deutsche Texte (Claude, sinngemäß; Kim liest gegen)
+// 243: deutsche Texte (sinngemäß; Kim liest gegen)
 window.KOLO.text.de = Object.assign({}, window.KOLO.text.en, {
   a_head: "Über KOLO AUDIO",
   a_1: "KOLO AUDIO ist ein unabhängiges Plugin-Studio aus dem Norden Deutschlands, gegründet von Kim Joschua Arnold.",

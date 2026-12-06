@@ -595,7 +595,7 @@ body.unterseite #inhalt :is(.h-claim, .h-gclaim, .h-datum, .h-mail button, .h-ka
   body.unterseite .h-text .h-mail-felder:focus-within { border-color: rgba(38,41,46,.6); }
 }
 
-/* ===== 239c (Claude, 25.11.) – Startbereich Produktseiten: weniger Text, starker CTA ===== */
+/* ===== 239c (25.11.) – Startbereich Produktseiten: weniger Text, starker CTA ===== */
 /* KOLORIT: Claim hebt sich ab */
 .held-produkt-k .held-foto::after{content:"";position:absolute;inset:0;pointer-events:none;background:
   radial-gradient(ellipse 44% 13% at 50% 17.5%, rgba(30,20,10,.50), rgba(30,20,10,0) 100%),
@@ -631,7 +631,7 @@ body.unterseite #inhalt :is(.h-claim, .h-gclaim, .h-datum, .h-mail button, .h-ka
 .ptext.gritgrund .gtx-neben p{font:500 16px/1.5 var(--pf),sans-serif;margin:0}
 .ptext.gritgrund .gupsell{margin-top:96px}
 .ptext.gritgrund .psys{max-width:1040px}
-/* ===== 239f (Claude, 25.11.) – Startseite KOLORIT-Bereich wie 239c: weniger Text, starker CTA ===== */
+/* ===== 239f (25.11.) – Startseite KOLORIT-Bereich wie 239c: weniger Text, starker CTA ===== */
 .held-start-k .h-kauf{order:1}
 .held-start-k .h-datum{order:2;display:block;font:400 19px/1.3 Michroma,sans-serif;letter-spacing:.03em;margin-top:18px;color:var(--text)}
 .held-start-k .h-mail{order:3;margin-top:10px}
@@ -640,7 +640,7 @@ body.unterseite #inhalt :is(.h-claim, .h-gclaim, .h-datum, .h-mail button, .h-ka
 .held-start-k .h-mail input{height:50px;font-size:15px}
 .held-start-k .h-mail button{height:50px;font-size:13.5px;background:#ecd8a0 !important;color:#1a1a1a !important;border:0 !important;
   box-shadow:0 6px 16px rgba(0,0,0,.38),0 1px 3px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.45)}
-/* ===== 239f (Claude, 25.11.) – Startseite KOLORIT-Bereich wie 239c: weniger Text, starker CTA ===== */
+/* ===== 239f (25.11.) – Startseite KOLORIT-Bereich wie 239c: weniger Text, starker CTA ===== */
 .held-start-k .h-kauf{order:1}
 .held-start-k .h-datum{order:2;font-size:19px;margin-top:14px !important}
 .held-start-k .h-mail{order:3;margin-top:4px}
@@ -679,7 +679,7 @@ body.unterseite #inhalt :is(.h-claim, .h-gclaim, .h-datum, .h-mail button, .h-ka
   .held-produkt-k .h-mail button,.held-start-k .h-mail button,.held-grit:not(.held-ohnekopf) .h-mail button{font-size:max(9px, .8508cqw)}
 }
 
-/* ===== 240b (Claude, 25.11.) – Hörbeispiele als schlichte Liste ===== */
+/* ===== 240b (25.11.) – Hörbeispiele als schlichte Liste ===== */
 .hl{max-width:640px;margin:0 auto clamp(56px,7vw,104px);color:#26292e}
 .hl-titel{font:400 22px/1.2 Michroma,sans-serif !important;letter-spacing:.06em !important;margin:0 0 6px !important;text-align:left;color:#26292e}
 .hl-unter{font:500 16px/1.5 Barlow,sans-serif !important;margin:0 0 18px !important;opacity:.75 !important;text-align:left}
@@ -705,7 +705,7 @@ body.unterseite #inhalt :is(.h-claim, .h-gclaim, .h-datum, .h-mail button, .h-ka
 /* 240b: Titel + Unterzeile mittig wie die übrigen Abschnitte (Kim 02:36) */
 .hl-titel,.hl-unter{text-align:center !important}
 
-/* ===== 241 (Claude, 25.11.) – eine Inhaltsbreite, Fuß bündig, Umbrüche ===== */
+/* ===== 241 (25.11.) – eine Inhaltsbreite, Fuß bündig, Umbrüche ===== */
 @media (min-width:768px){
   .fuss-spalten{display:flex;justify-content:space-between;width:min(860px,100%);gap:0}
   .fuss-spalten nav{min-width:0}
@@ -715,7 +715,7 @@ body.unterseite #inhalt :is(.h-claim, .h-gclaim, .h-datum, .h-mail button, .h-ka
 .ptext p,.ptext dd{text-wrap:pretty}
 .ptext .ptrio p,.ptext.gritgrund .gtx p{text-wrap:balance}
 
-/* ===== 242 (Claude, 25.11.) – vor dem Creator-Versand ===== */
+/* ===== 242 (25.11.) – vor dem Creator-Versand ===== */
 
 /* 20 Haupt-Knöpfe: dunkles Anthrazit mit heller Schrift (stärkster Kontrast auf Gold, Creme und Beton), E-Mail-Feld hell */
 :root { --cta: #1c1e22; --cta-hell: #2c2f35; --cta-text: #f4eee4; --feld-hell: rgba(250,246,238,.82); }
