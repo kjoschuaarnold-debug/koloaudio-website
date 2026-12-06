@@ -876,3 +876,25 @@ body.unterseite #inhalt .ptext.handbuch248 p.hb-dl { max-width: none; margin: 28
 .hb-liste li { margin: 0; padding: 0; }
 .hb-liste a { display: block; padding: 8px 18px; font: 500 16px/1.2 Barlow, sans-serif; color: #26292e; text-decoration: none; white-space: nowrap; text-align: left; }
 .hb-liste a:hover, .hb-liste a:focus-visible { background: rgba(38,41,46,.08); outline: none; }
+
+/* 278/278b Fuß: Social-Symbole unter der Link-Zeile. Offizielle Symbole (Instagram: Meta Brand Resource Center, YouTube: brand.youtube), einfarbig Weiß,
+   nicht umgefärbt; Hover nur über die Deckkraft. Höhen: Instagram 30 px, YouTube 26 px (37 px breit). TikTok vorerst ohne Symbol (kein offizielles einfarbiges vorhanden). Tippfläche 44 × 44 px. */
+.fuss-sozial { display: flex; justify-content: center; align-items: center; gap: 12px; margin: -6px 0; }
+.fuss-sozial a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: #fff; text-decoration: none; opacity: .75; transition: opacity .15s; }
+.fuss-sozial a:hover, .fuss-sozial a:focus-visible { opacity: 1; }
+.fuss-sozial svg { display: block; flex: none; }
+
+/* ===================================================================== 289 ===== */
+/* Eigene Seite /about (EN + DE): Aufbau wie Impressum/Lizenz, Foto klein wie bisher (128 px, Handy 100 px) */
+.about-seite > p { font-size: 18px; }
+.about-person { display: flex; align-items: center; gap: 22px; margin-top: 34px; }
+.about-foto { flex: none; }
+.about-foto img { display: block; width: 128px; height: 128px; border-radius: 6px; object-fit: cover; }
+.about-text p { margin: 0; }
+.about-name { font-weight: 600; }
+.about-zeile { color: var(--leise); margin-top: 4px !important; }
+@media (max-width: 900px) { .about-foto img { width: 100px; height: 100px; } }
+@media (max-width: 420px) { .about-person { gap: 16px; } }
+/* kurze Seite: Fuß unten am Fensterrand statt mitten im Bild */
+body:has(.about-seite) { min-height: 100svh; display: flex; flex-direction: column; }
+.about-seite { flex: 1 0 auto; width: 100%; }
