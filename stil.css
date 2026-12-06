@@ -898,3 +898,6 @@ body.unterseite #inhalt .ptext.handbuch248 p.hb-dl { max-width: none; margin: 28
 /* kurze Seite: Fuß unten am Fensterrand statt mitten im Bild */
 body:has(.about-seite) { min-height: 100svh; display: flex; flex-direction: column; }
 .about-seite { flex: 1 0 auto; width: 100%; }
+/* ===== 292 ===== */
+.about-seite > h2.about-geschichte { margin: 56px 0 16px; }
+.about-seite > h2.about-geschichte ~ p { line-height: 1.65; margin: 0 0 1.1em; }
