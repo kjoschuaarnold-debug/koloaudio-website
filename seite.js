@@ -242,17 +242,27 @@
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") ks.forEach(function (k) { k.zu(k.contains(document.activeElement)); }); });
 })();
 
-// 15.12.2026 Launch: Kauf-Knopf (#buy) öffnet die Moonbase-Kasse für KOLORIT (Launch-Rabatt greift dort automatisch).
-// Klappt die eingebettete Kasse nicht, geht es zur gehosteten Moonbase-Kasse.
+// 15.12.2026 Launch: Knöpfe an Moonbase.
+// #buy   -> Kasse KOLORIT (Launch-Rabatt greift dort automatisch)
+// #trial -> KOLORIT laden (kostenloses Konto, Plugin läuft 14 Tage als Demo)
+// #grit  -> KOLO GRIT laden (kostenloses Konto)
+// Klappt das eingebettete Fenster nicht, geht es zur gehosteten Moonbase-Seite.
 document.addEventListener("click", function (e) {
-  var a = e.target && e.target.closest ? e.target.closest('a[href="#buy"]') : null;
+  var a = e.target && e.target.closest ? e.target.closest('a[href="#buy"],a[href="#trial"],a[href="#grit"]') : null;
   if (!a) return;
   e.preventDefault();
-  var weiter = function () { location.href = "https://koloaudio.moonbase.sh/buy/kolorit"; };
+  var ziel = a.getAttribute("href");
+  var mb = "https://koloaudio.moonbase.sh";
+  var plan = {
+    "#buy":   { f: "purchase",         id: "kolorit",   ersatz: mb + "/buy/kolorit" },
+    "#trial": { f: "download_product", id: "kolorit",   ersatz: mb + "/download/kolorit" },
+    "#grit":  { f: "download_product", id: "kolo-grit", ersatz: mb + "/download/kolo-grit" }
+  }[ziel];
+  var weiter = function () { location.href = plan.ersatz; };
   var M = window.Moonbase;
-  if (!M || typeof M.purchase !== "function") { weiter(); return; }
+  if (!M || typeof M[plan.f] !== "function") { weiter(); return; }
   try {
-    var r = M.purchase({ product_id: "kolorit" });
+    var r = M[plan.f]({ product_id: plan.id });
     if (r && typeof r.catch === "function") r.catch(weiter);
   } catch (err) { weiter(); }
 });
