@@ -241,3 +241,18 @@
   document.addEventListener("click", function (e) { ks.forEach(function (k) { if (!k.contains(e.target)) k.zu(false); }); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") ks.forEach(function (k) { k.zu(k.contains(document.activeElement)); }); });
 })();
+
+// 15.12.2026 Launch: Kauf-Knopf (#buy) öffnet die Moonbase-Kasse für KOLORIT (Launch-Rabatt greift dort automatisch).
+// Klappt die eingebettete Kasse nicht, geht es zur gehosteten Moonbase-Kasse.
+document.addEventListener("click", function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href="#buy"]') : null;
+  if (!a) return;
+  e.preventDefault();
+  var weiter = function () { location.href = "https://koloaudio.moonbase.sh/buy/kolorit"; };
+  var M = window.Moonbase;
+  if (!M || typeof M.purchase !== "function") { weiter(); return; }
+  try {
+    var r = M.purchase({ product_id: "kolorit" });
+    if (r && typeof r.catch === "function") r.catch(weiter);
+  } catch (err) { weiter(); }
+});
