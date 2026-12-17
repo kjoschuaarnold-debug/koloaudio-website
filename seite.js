@@ -245,7 +245,7 @@
 // 15.12.2026 Launch: Knöpfe an Moonbase.
 // #buy   -> Kasse KOLORIT (Launch-Rabatt greift dort automatisch)
 // #trial -> KOLORIT laden (kostenloses Konto, Plugin läuft 14 Tage als Demo)
-// #grit  -> KOLO GRIT laden (kostenloses Konto)
+// #grit  -> Kasse KOLO GRIT, Variante „free“ (0 €, Newsletter)
 // Klappt das eingebettete Fenster nicht, geht es zur gehosteten Moonbase-Seite.
 document.addEventListener("click", function (e) {
   var a = e.target && e.target.closest ? e.target.closest('a[href="#buy"],a[href="#trial"],a[href="#grit"]') : null;
@@ -256,7 +256,7 @@ document.addEventListener("click", function (e) {
   var plan = {
     "#buy":   { f: "purchase",         id: "kolorit",   ersatz: mb + "/buy/kolorit" },
     "#trial": { f: "download_product", id: "kolorit",   ersatz: mb + "/download/kolorit" },
-    "#grit":  { f: "download_product", id: "kolo-grit", ersatz: mb + "/download/kolo-grit" }
+    "#grit":  { f: "purchase",         id: "kolo-grit", ersatz: mb + "/buy/kolo-grit?variation=free" }
   }[ziel];
   var weiter = function () { location.href = plan.ersatz; };
   var M = window.Moonbase;
