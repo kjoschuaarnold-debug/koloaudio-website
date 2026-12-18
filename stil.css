@@ -445,19 +445,9 @@ html.ab .held-produkt-k { --a: .7969; }
 /* 2 Plugin-Ecken */
 .h-plug { border-radius: clamp(5px, .7976cqw, 11px); }
 /* 6, 9, 10, 11 E-Mail-Feld */
-.h-mail { width: min(41.36cqw, 62%); margin-top: .2954cqw !important; }
-.h-mail-felder { display: flex; gap: .7386cqw; }
-.h-mail input, .h-mail button { box-sizing: border-box; align-self: stretch; margin: 0; }
-.h-mail input { flex: 1; min-width: 0; font: 400 max(11px, 1.0635cqw) Barlow, sans-serif; padding: .75em 1em; border-radius: 3px; border: 1px solid rgba(244,238,228,.5);
-  background: rgba(18,15,12,.45); color: #f4eee4; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); height: auto; }
-.h-mail input::placeholder { color: rgba(244,238,228,.6); }
-.h-mail button { flex: 0 0 auto; font: 400 max(9px, .8508cqw) Michroma, sans-serif; letter-spacing: .1em; padding: .8em 1.3em; border-radius: 3px; border: 1px solid rgba(244,238,228,.5);
-  background: rgba(22,18,14,.42); color: #f4eee4; white-space: nowrap; cursor: pointer; height: auto; text-transform: none; }
 .h-hinweis { font: 500 max(11px, 1.0103cqw) Barlow, sans-serif; color: #f4eee4; margin-top: -.4431cqw !important; text-shadow: 0 1px 4px rgba(0,0,0,.7), 0 0 10px rgba(0,0,0,.35); }
 .h-hinweis a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 /* 13 Datumszeile */
-.h-datum { font: 400 max(13px, 1.5421cqw)/1.2 Michroma, sans-serif; letter-spacing: .04em; color: #f7f2e8; -webkit-text-stroke: .025em currentColor; text-shadow: 0 2px 8px rgba(0,0,0,.45); margin-top: .6% !important; }
-.h-preis-vor { margin-top: -.4431cqw !important; }
 .h-formate.nach-preis { margin-top: 1.4% !important; }
 /* 17, 18 Formate- und Hinweiszeilen */
 .h-formate { font-size: max(10px, 1.0103cqw) !important; letter-spacing: .08em !important; -webkit-text-stroke: .02em currentColor; opacity: 1 !important; }
@@ -481,11 +471,6 @@ html.ab .held-produkt-k { --a: .7969; }
 .h-gclaim { font: 400 max(20px, 3.1906cqw)/1.15 Michroma, sans-serif; letter-spacing: .07em; color: #26292e; -webkit-text-stroke: .03em #26292e; text-wrap: balance; margin: 0 0 .3em !important;
   text-align: center; text-shadow: 0 .5px 0 rgba(255,255,255,.22); }
 .h-gclaim + .h-unter2 { font-size: max(13px, 1.3826cqw) !important; opacity: 1 !important; }
-.h-text .h-datum { color: #26292e; text-shadow: 0 .5px 0 rgba(255,255,255,.22); }
-.h-text .h-mail { width: 100%; max-width: 33.97cqw; }
-.h-text .h-mail input { background: rgba(255,255,255,.55); border-color: rgba(38,41,46,.35); color: #1d1f24; }
-.h-text .h-mail input::placeholder { color: rgba(29,31,36,.55); }
-.h-text .h-mail button { background: linear-gradient(180deg, #f4f6f8 0%, #dfe3e7 48%, #c6cbd1 100%); color: #1d1f24; border-color: rgba(38,41,46,.35); box-shadow: 0 4px 12px rgba(0,0,0,.25); }
 .h-text .h-hinweis { color: #26292e; text-shadow: 0 .5px 0 rgba(255,255,255,.22); }
 .h-text .h-formate { color: #26292e; margin-top: .1477cqw !important; text-shadow: none; }
 /* 14, 15, 16 GRIT-Produktseite Text */
@@ -504,15 +489,10 @@ html.ab .held-produkt-k { --a: .7969; }
 .ptext .glink{font:500 16px Barlow,sans-serif;color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .ptext .gupsell.leise + .psys{margin-top:64px}
 @media (max-width: 600px) {
-  .h-mail { width: 100%; }
-  .h-mail-felder { gap: 8px; }
-  .h-text .h-mail { max-width: none; }
   .held-kolorit .h-hinweis { margin-top: -4px !important; }
   .h-text .h-wm-titel { width: 62% !important; margin-bottom: 4px !important; }
   /* Handy: Text steht unter dem Plugin -> Licht gleichmäßig, damit die dunkle Schrift überall lesbar bleibt */
   .held-grit .held-foto::after { background: rgba(214,218,223,.42); -webkit-mask-image: none; mask-image: none; }
-  .h-mail input { font-size: 10.5px; padding: .75em .7em; }
-  .h-mail button { padding: .8em .9em; }
 }
 
 /* ===================================================================== 235c ===== */
@@ -550,13 +530,6 @@ body.start, html.ab body.start { --ak: .736; }
   /* 3 „Harmonic Color Processor“ ×1,22, Strich 0,83 px */
   .held-start-k .h-unter { font-size: max(10.98px, 1.2975cqw) !important; -webkit-text-stroke: .83px currentColor; }
   /* 4 E-Mail + NOTIFY ME als ein Rahmen, Breite = Schriftzug, mittig */
-  .held-start-k .h-mail { width: 50.6%; margin-left: auto; margin-right: auto; }
-  .held-start-k .h-mail-felder { gap: 0; border: 1px solid rgba(244,238,228,.5); border-radius: 3px;
-    background: rgba(18,15,12,.45); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); overflow: hidden; }
-  .held-start-k .h-mail input { border: 0; border-radius: 0; background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
-  .held-start-k .h-mail button { border: 0; border-left: 1px solid rgba(244,238,228,.35); border-radius: 0; background: transparent; }
-  .held-start-k .h-mail button:hover { background: rgba(244,238,228,.08); }
-  .held-start-k .h-mail-felder:focus-within { border-color: rgba(244,238,228,.85); }
   /* 5 GRIT-Plugin so hoch wie das KOLORIT-Plugin */
   .held-ohnekopf .h-plug { width: calc(var(--wk) * .34576) !important; }
   /* 6 „Grit“-Schriftzug */
@@ -579,21 +552,11 @@ body.unterseite #inhalt .ptext.stoff :is(p, dd, a.glink) { color: color-mix(in s
 body.unterseite #inhalt .ptext.stoff.gritgrund :is(p, dd, a.glink) { color: color-mix(in srgb, #24272c 65%, #111); }
 body.unterseite #inhalt .ptext.stoff p b { color: inherit; }
 /* 11 Michroma-Überschriften/Begriffe im Inhalt: Strich 0,35 px */
-body.unterseite #inhalt :is(.h-claim, .h-gclaim, .h-datum, .h-mail button, .h-kauf, .h-kauf2, .h-formate, .ptext h2, .ptext h3, .ptext dt) { -webkit-text-stroke: .35px currentColor; }
+body.unterseite #inhalt :is(.h-claim, .h-gclaim, .h-kauf, .h-kauf2, .h-formate, .ptext h2, .ptext h3, .ptext dt) { -webkit-text-stroke: .35px currentColor; }
 /* 12 Feature-Listen: Begriff und Text auf gemeinsamer Grundlinie */
 .ptext .pliste > div { align-items: baseline; }
 .ptext .pliste dt { padding-top: 0; }
 /* 13 E-Mail + NOTIFY ME als ein Rahmen: KOLORIT-Kopf dunkel, GRIT hell */
-@media (min-width: 601px) {
-  .held-produkt-k .h-mail-felder { gap: 0; border: 1px solid rgba(244,238,228,.5); border-radius: 3px; background: rgba(18,15,12,.45); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); overflow: hidden; }
-  .held-produkt-k .h-mail input { border: 0; border-radius: 0; background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
-  .held-produkt-k .h-mail button { border: 0; border-left: 1px solid rgba(244,238,228,.35); border-radius: 0; background: transparent; }
-  .held-produkt-k .h-mail-felder:focus-within { border-color: rgba(244,238,228,.85); }
-  body.unterseite .h-text .h-mail-felder { gap: 0; border: 1px solid rgba(38,41,46,.35); border-radius: 3px; background: rgba(255,255,255,.55); overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,.12); }
-  body.unterseite .h-text .h-mail input { border: 0; border-radius: 0; background: transparent; }
-  body.unterseite .h-text .h-mail button { border: 0; border-left: 1px solid rgba(38,41,46,.3); border-radius: 0; background: transparent; box-shadow: none; }
-  body.unterseite .h-text .h-mail-felder:focus-within { border-color: rgba(38,41,46,.6); }
-}
 
 /* ===== 239c (25.11.) – Startbereich Produktseiten: weniger Text, starker CTA ===== */
 /* KOLORIT: Claim hebt sich ab */
@@ -602,22 +565,11 @@ body.unterseite #inhalt :is(.h-claim, .h-gclaim, .h-datum, .h-mail button, .h-ka
   radial-gradient(ellipse 28% 17% at 50% 85%, rgba(30,20,10,.38), rgba(30,20,10,0) 100%);}
 .held-produkt-k .h-claim{text-shadow:0 1px 2px rgba(0,0,0,.35),0 2px 18px rgba(0,0,0,.35)}
 /* KOLORIT unter dem Plugin: Datum + Preis, dann CTA, Formate raus aus dem Startbereich */
-.held-produkt-k .h-datum{order:1;font-size:19px;margin-top:10px}
-.held-produkt-k .h-preis-vor{order:2;font-size:15px;margin-top:-4px}
-.held-produkt-k .h-mail{order:3;margin-top:12px}
 .held-produkt-k .h-hinweis{order:4;margin-top:-2px;font-size:11px;opacity:.8}
 .held-produkt-k .h-formate{display:none}
 /* CTA KOLORIT: voller Knopf in Kauf-Farbe */
-.held-produkt-k .h-mail input{height:50px;font-size:15px}
-.held-produkt-k .h-mail button{height:50px;font-size:13.5px;background:#ecd8a0;color:#1a1a1a;border:0;
-  box-shadow:0 6px 16px rgba(0,0,0,.38),0 1px 3px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.45)}
 /* KOLO GRIT rechts: weniger Stufen, Formate raus, CTA groß */
 .held-grit:not(.held-ohnekopf) .h-unter2{font-size:22px;opacity:.85}
-.held-grit:not(.held-ohnekopf) .h-datum{font-size:18px;margin-top:18px}
-.held-grit:not(.held-ohnekopf) .h-mail{margin-top:6px}
-.held-grit:not(.held-ohnekopf) .h-mail input{height:58px;font-size:17px}
-.held-grit:not(.held-ohnekopf) .h-mail button{height:58px;font-size:16px;background:linear-gradient(180deg,#3a3e45 0%,#24272c 100%) !important;color:#f4f6f8 !important;border:0 !important;
-  box-shadow:0 6px 16px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.12)}
 .held-grit:not(.held-ohnekopf) .h-hinweis{font-size:13px;opacity:.7;margin-top:-2px}
 .held-grit:not(.held-ohnekopf) .h-formate{display:none}
 /* 239e – KOLO-GRIT-Beschreibung nur Text, zwei Stufen (12er-Raster, 1040 px) */
@@ -633,40 +585,16 @@ body.unterseite #inhalt :is(.h-claim, .h-gclaim, .h-datum, .h-mail button, .h-ka
 .ptext.gritgrund .psys{max-width:1040px}
 /* ===== 239f (25.11.) – Startseite KOLORIT-Bereich wie 239c: weniger Text, starker CTA ===== */
 .held-start-k .h-kauf{order:1}
-.held-start-k .h-datum{order:2;display:block;font:400 19px/1.3 Michroma,sans-serif;letter-spacing:.03em;margin-top:18px;color:var(--text)}
-.held-start-k .h-mail{order:3;margin-top:10px}
 .held-start-k .h-hinweis{order:4;margin-top:-2px;font-size:11px;opacity:.8}
 .held-start-k .h-formate{display:none}
-.held-start-k .h-mail input{height:50px;font-size:15px}
-.held-start-k .h-mail button{height:50px;font-size:13.5px;background:#ecd8a0 !important;color:#1a1a1a !important;border:0 !important;
-  box-shadow:0 6px 16px rgba(0,0,0,.38),0 1px 3px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.45)}
 /* ===== 239f (25.11.) – Startseite KOLORIT-Bereich wie 239c: weniger Text, starker CTA ===== */
 .held-start-k .h-kauf{order:1}
-.held-start-k .h-datum{order:2;font-size:19px;margin-top:14px !important}
-.held-start-k .h-mail{order:3;margin-top:4px}
-.held-start-k .h-mail-felder{border:0 !important}
 .held-start-k .h-hinweis{order:4;margin-top:-2px;font-size:11px;opacity:.8}
 .held-start-k .h-formate{display:none}
-.held-start-k .h-mail input{height:50px;font-size:15px;border:1px solid rgba(244,238,228,.5) !important;background:rgba(20,16,12,.35) !important}
-.held-start-k .h-mail button{height:50px;font-size:13.5px;background:#ecd8a0 !important;color:#1a1a1a !important;border:0 !important;
-  box-shadow:0 6px 16px rgba(0,0,0,.38),0 1px 3px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.45)}
 
 /* ===== 239b – Moonbase-Newsletter: Meldung unter Feld + Knopf, Schrift wie .h-hinweis ===== */
-.h-mail [data-moonbase-message]{margin:6px 0 0;font:500 max(11px, 1.0103cqw) Barlow, sans-serif;color:#f4eee4;text-shadow:0 1px 4px rgba(0,0,0,.7), 0 0 10px rgba(0,0,0,.35);text-align:center;text-wrap:balance}
-.h-mail [data-moonbase-message]:empty{display:none}
-.h-text .h-mail [data-moonbase-message]{color:#26292e;text-shadow:0 .5px 0 rgba(255,255,255,.22)}
-.held-produkt-k .h-mail [data-moonbase-message],.held-start-k .h-mail [data-moonbase-message]{font-size:11px;opacity:.8}
-.held-grit:not(.held-ohnekopf) .h-mail [data-moonbase-message]{font-size:13px;opacity:.7}
-.h-mail[data-moonbase-state="subscribed"] .h-mail-felder,.h-mail[data-moonbase-state="confirmation_sent"] .h-mail-felder{display:none !important}
 
 /* ===== 239 – Fehlerkorrektur Handy/Tablet: Breiten aus 239c/239f nur ab 1024 px, darunter Breite wie Stand 238 ===== */
-@media (min-width: 1024px) {
-  .held-produkt-k .h-mail{width:min(600px,62%)}
-  .held-produkt-k .h-mail button{padding:0 1.8em}
-  .held-grit:not(.held-ohnekopf) .h-mail button{padding:0 1.6em}
-  .held-start-k .h-mail{width:min(600px,62%) !important}
-  .held-start-k .h-mail button{padding:0 1.8em}
-}
 /* GRIT-Text (239e): bis 600 px einspaltig, 601–1023 px Hauptteil einspaltig + Nebenteil zweispaltig */
 @media (max-width: 1023px) {
   .ptext.gritgrund .gtx-haupt{grid-template-columns:1fr;row-gap:40px}
@@ -674,9 +602,6 @@ body.unterseite #inhalt :is(.h-claim, .h-gclaim, .h-datum, .h-mail button, .h-ka
 }
 @media (max-width: 600px) {
   .ptext.gritgrund .gtx-neben{grid-template-columns:1fr}
-}
-@media (max-width: 1023px) {
-  .held-produkt-k .h-mail button,.held-start-k .h-mail button,.held-grit:not(.held-ohnekopf) .h-mail button{font-size:max(9px, .8508cqw)}
 }
 
 /* ===== 240b (25.11.) – Hörbeispiele als schlichte Liste ===== */
@@ -719,20 +644,13 @@ body.unterseite #inhalt :is(.h-claim, .h-gclaim, .h-datum, .h-mail button, .h-ka
 
 /* 20 Haupt-Knöpfe: dunkles Anthrazit mit heller Schrift (stärkster Kontrast auf Gold, Creme und Beton), E-Mail-Feld hell */
 :root { --cta: #1c1e22; --cta-hell: #2c2f35; --cta-text: #f4eee4; --feld-hell: rgba(250,246,238,.82); }
-.held-start-k .h-mail button,
-.held-produkt-k .h-mail button,
-.held-grit:not(.held-ohnekopf) .h-mail button,
+
 .held-ohnekopf .h-kauf.h-silber {
   background: linear-gradient(180deg, #2c2f35 0%, #1a1c20 100%) !important; color: var(--cta-text) !important; border: 0 !important;
   box-shadow: 0 6px 16px rgba(0,0,0,.30), 0 1px 3px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.12) !important;
 }
-.held-start-k .h-mail button:hover, .held-produkt-k .h-mail button:hover,
-.held-grit:not(.held-ohnekopf) .h-mail button:hover, .held-ohnekopf .h-kauf.h-silber:hover { background: linear-gradient(180deg, #383c43 0%, #24272c 100%) !important; }
+ .held-ohnekopf .h-kauf.h-silber:hover { background: linear-gradient(180deg, #383c43 0%, #24272c 100%) !important; }
 /* Feld hell, damit Feld + Knopf als Einheit lesbar sind */
-.held-start-k .h-mail input, .held-produkt-k .h-mail input { background: var(--feld-hell) !important; color: #1d1f24 !important; border-color: rgba(38,41,46,.25) !important;
-  -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
-.held-start-k .h-mail input::placeholder, .held-produkt-k .h-mail input::placeholder { color: rgba(29,31,36,.55); }
-.held-produkt-k .h-mail-felder { background: transparent !important; border-color: rgba(38,41,46,.25) !important; }
 /* DISCOVER KOLORIT ist Nebenweg: ruhiger Rahmen statt zweitem vollen Knopf */
 .held-start-k .h-kauf { background: rgba(22,18,14,.38); color: #f4eee4; border: 1px solid rgba(244,238,228,.7); box-shadow: none;
   -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
@@ -787,10 +705,6 @@ body.unterseite { --wk: min(100vw, calc((100svh - var(--kopf)) / .8364)); }
   .ptext .psys .pklein { margin: 0 auto; }
   .ptext.gritgrund .gtx-haupt p { margin: 0 auto; }
   /* 13 E-Mail-Feld und Knopf als eine Einheit */
-  .h-mail-felder { gap: 0 !important; border: 1px solid rgba(38,41,46,.3) !important; border-radius: 3px; overflow: hidden; }
-  .h-mail input { border: 0 !important; border-radius: 0 !important; }
-  .h-mail button { border-radius: 0 !important; box-shadow: none !important; }
-  .h-text .h-mail-felder { border-color: rgba(38,41,46,.4) !important; }
   /* 17 Startseite: GRIT-Plugin größer, Schriftzug kleiner */
   .held-ohnekopf .h-plug { width: 59.4% !important; }   /* Kim 16:18: 10 % kleiner, KOLORIT bleibt der Star */
   .held-ohnekopf .h-wm-titel { width: 44% !important; }
@@ -799,19 +713,9 @@ body.unterseite { --wk: min(100vw, calc((100svh - var(--kopf)) / .8364)); }
 /* 22 (Teil) Handy GRIT-Produktseite: Überschrift größer als die Datumszeile */
 @media (max-width: 600px) {
   .held-grit:not(.held-ohnekopf) .h-gclaim { font-size: 27px !important; }
-  .held-grit:not(.held-ohnekopf) .h-datum { font-size: 16px !important; }
 }
 
 /* 242c (Kim 17:00): E-Mail-Feld + Knopf als EIN Kasten – gleiche Höhe, eine Rundung außen, kein Bruch */
-.h-mail .h-mail-felder { display: flex !important; align-items: stretch !important; gap: 0 !important; height: 52px;
-  border: 1px solid rgba(38,41,46,.28) !important; border-radius: 6px !important; overflow: hidden !important;
-  background: var(--feld-hell) !important; box-shadow: 0 6px 16px rgba(0,0,0,.16) !important;
-  -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
-.h-mail .h-mail-felder input { flex: 1 1 auto; height: auto !important; margin: 0 !important; border: 0 !important; border-radius: 0 !important;
-  background: transparent !important; box-shadow: none !important; outline: none; }
-.h-mail .h-mail-felder button { flex: 0 0 auto; height: auto !important; margin: 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
-.h-mail .h-mail-felder:focus-within { border-color: rgba(38,41,46,.65) !important; box-shadow: 0 0 0 3px rgba(236,216,160,.45), 0 6px 16px rgba(0,0,0,.16) !important; }
-@media (max-width: 600px) { .h-mail .h-mail-felder { height: 54px; } }
 
 /* 246 (aus 243): Sprachumschalter als Links; Deutsch: Depth und Grit wieder gleich viele Zeilen */
 .kopf-sprache a { color: inherit; text-decoration: none; }
