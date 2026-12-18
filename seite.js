@@ -97,7 +97,19 @@
 (function () {
   var k = document.querySelector(".held-start-k"), g = document.querySelector(".held-ohnekopf");
   if (!k || !g) return;
-  function hoehe() { document.documentElement.style.setProperty("--khoehe", k.offsetHeight + "px"); }
+  // 337b/337c: Preisblock über und Textlink unter der Kaufzeile zählen nicht mit – das GRIT-Abteil bleibt so hoch wie vor 337
+  // (damals: Plugin, darunter Lücke + 1 % Rand, dann ein Knopf so hoch wie die Kaufzeile)
+  function hoehe() {
+    var z = k.querySelector(".h-kaufzeile"), p = k.querySelector(".h-plug"), extra = 0;
+    if (z && z.offsetParent && p) {
+      var hin = z.parentNode, cs = getComputedStyle(hin);
+      var vorher = (parseFloat(cs.rowGap) || 0) + .01 * (hin.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight));
+      var zb = z.getBoundingClientRect(), unten = zb.bottom;
+      [].forEach.call(k.querySelectorAll(".h-entdecken"), function (e) { if (e.offsetParent) unten = Math.max(unten, e.getBoundingClientRect().bottom); });
+      extra = (zb.top - p.getBoundingClientRect().bottom - vorher) + (unten - zb.bottom);
+    }
+    document.documentElement.style.setProperty("--khoehe", Math.round(k.getBoundingClientRect().height - extra) + "px");
+  }
   function paar() {
     var p = g.querySelector(".h-plug"), t = g.querySelector(".h-text"), r = g.querySelector(".held-rahmen");
     if (!p || !t || !r) return;

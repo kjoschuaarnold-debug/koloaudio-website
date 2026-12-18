@@ -901,3 +901,24 @@ body:has(.about-seite) { min-height: 100svh; display: flex; flex-direction: colu
 /* ===== 292 ===== */
 .about-seite > h2.about-geschichte { margin: 56px 0 16px; }
 .about-seite > h2.about-geschichte ~ p { line-height: 1.65; margin: 0 0 1.1em; }
+
+/* ===== 337 (18.12.) – Startseite KOLORIT: Kaufzeile wie auf der KOLORIT-Seite, „Discover KOLORIT“ als Textlink ===== */
+.held-start-k .h-kaufzeile .h-kauf { order: 0; background: #ecd8a0; color: #1a1a1a; border: 0;
+  box-shadow: 0 6px 16px rgba(0,0,0,.38), 0 1px 3px rgba(0,0,0,.3), inset 0 1px 0 rgba(255,255,255,.45); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.held-start-k .h-kaufzeile .h-kauf, .held-start-k .h-kaufzeile .h-kauf2 { -webkit-text-stroke: .35px currentColor; }
+.held-start-k .h-kaufzeile { margin-top: 1% !important; }   /* 337b: Knöpfe auf der Höhe des alten DISCOVER-Knopfs */
+.h-entdecken { font: 500 max(13px, 1.2cqw) Barlow, sans-serif; letter-spacing: .02em; color: #f4eee4; text-decoration: underline; text-decoration-thickness: 1px;
+  text-underline-offset: .22em; text-shadow: 0 1px 3px rgba(0,0,0,.55); }
+.h-entdecken:hover { color: #ecd8a0; }
+
+/* ===== 337c (18.12.) – Preisblock über der Kaufzeile (KOLORIT-Seite + Startseite), Werte aus referenz/337c/337c_preisblock.css ===== */
+.preisblock{position:relative;z-index:3;margin-top:.7% !important;text-align:center;line-height:1}
+.preisblock .pb-label{display:block;font:600 max(12px,1.3cqw) Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#f4eee4;text-shadow:0 1px 4px rgba(0,0,0,.8)}
+.preisblock .pb-preis{display:block;font:400 max(32px,3.6cqw) Michroma,sans-serif;color:#f4eee4;letter-spacing:.02em;margin-top:.35cqw;-webkit-text-stroke:.6px currentColor;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.preisblock .pb-preis .pb-eur{font-family:Barlow,sans-serif;font-weight:600;font-size:1.05em;margin-left:.3em;-webkit-text-stroke:0}
+.preisblock .pb-dann{display:block;font:600 max(15px,1.45cqw) Barlow,sans-serif;color:#f4eee4;letter-spacing:.02em;margin-top:.3cqw;text-shadow:0 1px 4px rgba(0,0,0,.8)}
+.preisblock + .h-kaufzeile{margin-top:.9% !important}
+/* Plugin ca. 10 % kleiner – nur im Startbereich der KOLORIT-Seite (Verhältnis .8364 → .93), GRIT-Seite und Startseite unverändert */
+.held-produkt-k{--wk:min(100vw, calc((100svh - var(--kopf)) / .93))}
+/* 337c (Kim 14:21): Knopftext „14 TAGE KOSTENLOS TESTEN“ nie umbrechen */
+html[lang="de"] .h-kaufzeile .h-kauf2{white-space:nowrap}
