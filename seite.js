@@ -134,7 +134,7 @@
 (function () {
   var liste = document.querySelector(".hl-liste"), AC = window.AudioContext || window.webkitAudioContext;
   if (!liste || !AC) return;
-  var NAMEN = ["drums", "kick-bass", "synth", "musik"], BLENDE = 0.02, ctx = null, aktiv = null;
+  var NAMEN = ["drums", "bass", "synth"], BLENDE = 0.02, ctx = null, aktiv = null;
   function fmt(s) { s = Math.round(s); return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2); }
   function dekodiere(b) { return new Promise(function (ok, fehler) { ctx.decodeAudioData(b, ok, fehler); }); }
   var zeilen = [].slice.call(liste.querySelectorAll(".hl-zeile")).map(function (z, i) {
